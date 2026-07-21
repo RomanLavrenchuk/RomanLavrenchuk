@@ -35,6 +35,3 @@ Job search platform with real-time data, bookmarks and pagination.
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/romanlavrenchuk)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white)](https://github.com/RomanLavrenchuk)
 
-## 📊 GitHub Stats
-
-![Roman's GitHub stats](https://github-readme-stats.vercel.app/api?username=RomanLavrenchuk&show_icons=true&theme=default&hide_border=true)
